@@ -5,7 +5,7 @@
 
 ## Growth-oriented Software Engineer!
 
-- 🤵 Current Software Engineer at Bank of America
+- 🤵 Current Software Engineer II at Bank of America
 - ⏮ Previously a Data Science and Data Engineer intern at the [NYC Office of Cyber Command][nyc3]
 - 🎓 I earned a B.A/M.A dual degree in Statistics and Applied Math from [CUNY - Hunter College][school]
 - 🌱 I’m currently learning Cloud Engineering skills and advanced Data Structures and Algorithms
