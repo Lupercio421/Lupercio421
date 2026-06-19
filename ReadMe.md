@@ -10,8 +10,7 @@
 - 🎓 I earned a B.A/M.A dual degree in Statistics and Applied Math from [CUNY - Hunter College][school]
 - 🌱 I’m currently learning Cloud Engineering skills and advanced Data Structures and Algorithms
 - 🥅 2026 Goals: Volunteer with Latino Tech/Professsional communities, complete a SpringBoot project within the AWS techonlogy stack
-- ⚡ Fun facts: I speak Spanish and like to bike around Queens
-
+- ⚡ Fun facts: I speak Spanish
 
 ### Connect with me:
 
