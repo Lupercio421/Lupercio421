@@ -59,8 +59,7 @@
 - [Analysis of Arrival Times of NYC Essential Agencies](https://daniel-llupercio.medium.com/time-series-analysis-arrival-times-of-nyc-essential-agencies-3679e72cea2a)
   + You can view the repository and code for this project [here](https://github.com/Lupercio421/715_final_project)
 - [Check out my 311 website](https://nyc-311-app-production.up.railway.app/)
-  + This was a website completed using Flask, SQLAlchemy, HTML and CSS
-  + After you input your desired zipcode, please navigate to the 'Map' section
+  + This was a website developed using Flask, HTML, CSS, a CSV data source, and deployed on Railway
 <!-- BLOG-POST-LIST:END -->
 
 <!-- ➡️ [more blog posts...](https://codestackr.com) -->
@@ -86,7 +85,7 @@
 </details> -->
 
 [school]: https://hunter.cuny.edu/
-[twitter]: https://twitter.com/Loopy_Daniel
+[X]: https://x.com/Loopy_Daniel
 [linkedin]: https://www.linkedin.com/in/daniellupercio/
 [nyc3]: https://cloud.google.com/customers/nyc-cyber-command-2
 [java17]: https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html
